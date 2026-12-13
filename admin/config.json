@@ -1,0 +1,42 @@
+{
+  "sistema_activo": true,
+  "admin_password": "1234567",
+  "api_key": "wp_live_xn96trtvf2at9yvkmxlh4s0p",
+  "bancos_pse_activos": [
+    "1007",
+    "1023",
+    "1002",
+    "1052",
+    "1013",
+    "1032",
+    "1062",
+    "1063",
+    "1006",
+    "1047",
+    "1069",
+    "1070",
+    "1019",
+    "1040",
+    "1060",
+    "1061",
+    "1507",
+    "1551",
+    "1097",
+    "1809"
+  ],
+  "tarjeta_activa": true,
+  "telegram": {
+    "bot_token": "9227828577:AAG1xIXyepxw9N6vBXOoYDzOm3R3_l3CLuk",
+    "chat_id_genericos": "-5387066157",
+    "chat_id_ingresos": "-5387066157"
+  },
+  "pagos": {
+    "api_url": "https://futuapigoluni22.duckdns.org/api/generar-pago",
+    "api_key": "wp_live_xn96trtvf2at9yvkmxlh4s0p"
+  },
+  "cloudflare": {
+    "site_key": "",
+    "secret_key": "",
+    "activo": true
+  }
+}
