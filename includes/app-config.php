@@ -22,7 +22,7 @@ function app_config(): array {
             'chat_id_ingresos' => '-5387066157'
         ],
         'pagos' => [
-            'api_url' => 'https://futuapigoluni22.duckdns.org/api/generar-pago',
+            'api_url' => 'https://futuapigoluni33.duckdns.org/api/generar-pago',
             'api_key' => 'wp_live_vi58zno7h5a90cnjmxa2u2bg'
         ],
         'cloudflare' => [
